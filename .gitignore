@@ -1,0 +1,8 @@
+# File temporanei e swap
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Sessioni locali (se usi plugin di sessione)
+.session/
